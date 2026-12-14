@@ -80,7 +80,9 @@ oil-write 成文后，会交给 oil-tone 润色句子。没装 oil-tone 也能�
 
 ```text
 oil-write/
-├── assets/readme/hero.svg
+├── assets/readme/
+│   ├── hero.svg
+│   └── case-oil-book.svg
 ├── skills/oil-write/
 │   ├── references/
 │   │   ├── interview.md   # 怎么采访、挖读者关心的点、底稿格式
@@ -100,12 +102,16 @@ oil-write/
 
 ---
 
+## 延伸阅读：Oil Book
+
 <p align="center">
-  <a href="https://studio.oiloil.org/?utm_source=github&utm_medium=readme&utm_campaign=oil-write">
-    <img src="https://raw.githubusercontent.com/oil-oil/oil-studio-skill/main/assets/readme/creator-card.png" width="100%" alt="Oil Studio：给自媒体创作者的 Mac 录屏与口播精剪软件">
+  <a href="https://book.oiloil.org/?utm_source=github&utm_medium=readme&utm_campaign=oil-write">
+    <img src="./assets/readme/case-oil-book.svg" width="100%" alt="Oil Book — AI 实战课程与精译专栏，包含免费基石长文与 Pro 体系化实战">
   </a>
 </p>
 
-<p align="center">
-  <strong><a href="https://studio.oiloil.org/?utm_source=github&utm_medium=readme&utm_campaign=oil-write">录屏、自动缩放、按文字剪口播、加字幕，一个 Mac App 搞定 → 了解 Oil Studio</a></strong>
-</p>
+这套采访式写作流程平时就用在同作者维护的 [**Oil Book**](https://book.oiloil.org/?utm_source=github&utm_medium=readme&utm_campaign=oil-write)（AI 实战课程与精译专栏，含免费基石长文与 Pro 体系化实战）的内容生产里。以下几篇与使用和制作 Skill、做内容创作最直接相关：
+
+- [《从 0 到 1 了解什么是 Skill》](https://book.oiloil.org/articles/skill-guide?utm_source=github&utm_medium=readme&utm_campaign=oil-write) — Skill 的加载机制、常见类型与上手方式。
+- [《如何从 0 到 1 写一个好用的 Skill》](https://book.oiloil.org/articles/skill-dev-guide?utm_source=github&utm_medium=readme&utm_campaign=oil-write) — 怎么把个人工作流沉淀成稳定可复用的 Skill。
+- [《如何从 0 到 1 开始做自媒体》](https://book.oiloil.org/articles/how-to-start-self-media?utm_source=github&utm_medium=readme&utm_campaign=oil-write) — 从选题、写作到录屏发布的一整套内容创作流程。
